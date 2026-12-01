@@ -2,6 +2,7 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+.idea/
 .kotlin
 puthere/
 ench_1_21_5+/
@@ -11,6 +12,7 @@ recipe_1_21_5+/
 recipe_1_21-1_21_1/
 output_1_21_5+.txt
 output_1_21-1_21_4.txt
+generateEnchant.iml
 
 ### Eclipse ###
 .apt_generated
