@@ -21,7 +21,9 @@ following the instructions you can add compatibility between this datapack and o
 ### Steps
 
 - run the code in the repository once, a folder named "puthere" should be created
-- put all your .jar mods and .zip datapacks that you want to make compatible in the "puthere" folder
+- put all your .jar mods and .zip datapacks that you want to make compatible in the "puthere" folder,
+if you are playing a modpack, you can just put there every mod from the modpack's mod folder,
+no need to worry about which mod do and don't add new enchantments 
 - run the code again, 5 folders and 2 .txt should be created
 - to modify the datapack easily, unzip it, right-click and click 7-zip > extract to "enchantEverything-version",
 you can delete the .zip version of the datapack
