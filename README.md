@@ -8,6 +8,8 @@ Create a new issue for any bug or problem
 
 ## Compatibility with other datapacks/mods
 
+video tutorial following the steps https://www.youtube.com/watch?v=17AYr7caNNg&t
+
 following the instructions you can add compatibility between this datapack and other datapacks/mod enchantments
 
 <h3> <u>this only works for 1.21 or above</u> </h3>
